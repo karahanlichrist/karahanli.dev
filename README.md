@@ -15,7 +15,7 @@ Kişisel sitem. Ortada bir heykel, üstünde yağan kar, arkada kısık sesle pl
 ### `~ $ cat notlar.txt`
 
 ```text
-heykel      hazır model değil, sayfa açılırken tarayıcıda kodla şekilleniyor
+heykel      hazır model değil, tarayıcıda kodla oluşuyor
 discord     durumum ve dinlediğim şarkı siteye anlık düşüyor
 github      depolarım, dillerim ve son 30 günüm
 müzik       her girişte listemden rastgele bir şarkı, ses 5'te
