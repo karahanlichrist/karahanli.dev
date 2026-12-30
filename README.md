@@ -37,5 +37,6 @@ three.js  gsap    lenis        vercel
 ### `~ $ git clone kaynak-kod`
 
 ```text
-fatal: kaynak kod gizli. merak ettiğin bir şey varsa discord'dan yaz.
+fatal: kaynak kod gizli
+merak ettiğin bir şey varsa discord'dan yaz
 ```
