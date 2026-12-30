@@ -24,6 +24,7 @@ müzik       her girişte listemden rastgele bir şarkı, ses 5'te
 ### `~ $ head degisiklikler.txt`
 
 ```text
+30 ara   github bölümü 10 dakikada bir yenileniyor
 30 ara   kopyalama koruması: heykel başka adreste çalışmıyor
 30 ara   açılış yazısı kaydırınca kesilmiyor, sis gibi dağılıyor
 30 ara   açık oyunun logosu discord kartında çıkıyor
