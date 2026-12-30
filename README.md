@@ -21,6 +21,12 @@ github      depolarım, dillerim ve son 30 günüm
 müzik       her girişte listemden rastgele bir şarkı, ses 5'te
 ```
 
+### `~ $ head degisiklikler.txt`
+
+```text
+30 ara   açık oyunun logosu discord kartında çıkıyor
+```
+
 ### `~ $ cat stack.txt`
 
 ```text
