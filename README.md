@@ -1,31 +1,41 @@
-# karahanli.dev
+<a href="https://karahanli.dev"><img src="images/karahanli.webp" alt="karahanli.dev'in açılışı ve bölümleri, hareketli kayıt" width="100%"></a>
 
-[![karahanli.dev giriş ekranı](images/giris.jpg)](https://karahanli.dev)
+### `~ $ open karahanli.dev`
 
-Kişisel sitem. Tek sayfa, siyah beyaz, ortasında 3D bir heykel var.
+Kişisel sitem. Ortada bir heykel, üstünde yağan kar, arkada kısık sesle playlistim. Aşağı kaydırdıkça kamera heykelin etrafında dönüyor.
 
-**Canlı: [karahanli.dev](https://karahanli.dev)**
+<a href="https://karahanli.dev"><b>karahanli.dev</b></a>
 
-## Neler var
+### `~ $ status --live`
 
-- **3D heykel:** Hazır model değil, kodla üretiliyor. Sayfa kaydıkça kamera etrafında dolaşıyor.
-- **Canlı Discord durumu:** Çevrimiçi olup olmadığım, açık olan uygulama ve Spotify'da çalan şarkı anlık görünüyor.
-- **GitHub bölümü:** Depolar, diller ve son 30 günün etkinliği GitHub'dan geliyor.
-- **Müzik:** Her girişte listemden rastgele bir şarkı kısık sesle açılıyor. Şarkı ve ses üstteki düğmeden değişiyor.
-- **Mobil uyum:** Sayfa telefon ekranına göre de düzenlendi.
+<a href="https://discord.com/users/1253443274509914148"><img src="https://lanyard.cnrad.dev/api/1253443274509914148?theme=dark&bg=0d1117&borderRadius=12px&animated=true&hideDiscrim=true&idleMessage=%C5%9Fu%20an%20bir%20%C5%9Fey%20yapm%C4%B1yorum" alt="Discord durumum" width="410"></a>
 
-## Görüntüler
+Şu an ne yapıyorsam kartta o yazıyor: oyun, şarkı, uygulama. Tıklayınca Discord'dan yazabilirsin.
 
-| Hakkımda | Discord |
+### `~ $ cat notlar.txt`
+
+```text
+heykel      hazır model değil, sayfa açılırken tarayıcıda kodla şekilleniyor
+discord     durumum ve dinlediğim şarkı siteye anlık düşüyor
+github      depolarım, dillerim ve son 30 günüm
+müzik       her girişte listemden rastgele bir şarkı, ses 5'te
+```
+
+### `~ $ cat stack.txt`
+
+```text
+next.js   react   typescript   tailwind css
+three.js  gsap    lenis        vercel
+```
+
+### `~ $ ls images`
+
+| hakkımda | discord |
 |---|---|
-| ![Hakkımda bölümü](images/hakkimda.jpg) | ![Discord bölümü](images/discord.jpg) |
+| ![hakkımda bölümü](images/hakkimda.jpg) | ![discord bölümü](images/discord.jpg) |
 
-![Bağlantılar bölümü](images/baglantilar.jpg)
+### `~ $ git clone kaynak-kod`
 
-## Teknolojiler
-
-Next.js, React, TypeScript, Tailwind CSS, Three.js (React Three Fiber), GSAP, Lenis. Vercel'de yayında.
-
-## Kod
-
-Bu depo sitenin tanıtımı, kaynak kodu herkese açık değil. Soruların için [Discord](https://discord.com/users/1253443274509914148) üzerinden yazabilirsin.
+```text
+fatal: kaynak kod gizli. merak ettiğin bir şey varsa discord'dan yaz.
+```
