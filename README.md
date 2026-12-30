@@ -15,15 +15,18 @@ Kişisel sitem. Ortada bir heykel, üstünde yağan kar, arkada kısık sesle pl
 ### `~ $ cat notlar.txt`
 
 ```text
-heykel      hazır model değil, tarayıcıda kodla oluşuyor
+heykel      gerçek bir heykelin 3D taraması, mermeri ve ışığı sitede
 discord     durumum ve dinlediğim şarkı siteye anlık düşüyor
 github      depolarım, dillerim ve son 30 günüm
 müzik       her girişte listemden rastgele bir şarkı, ses 5'te
 ```
 
+<sub>Heykel: <a href="https://sketchfab.com/3d-models/virgin-mary-statue-immaculate-heart-2d0b2bea6f2448bb8daee67a95e1fdef">Immaculate Heart</a>, marchi123, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, uyarlandı</sub>
+
 ### `~ $ head degisiklikler.txt`
 
 ```text
+30 ara   yeni heykel: Immaculate Heart
 30 ara   github bölümü 10 dakikada bir yenileniyor
 30 ara   kopyalama koruması: heykel başka adreste çalışmıyor
 30 ara   açılış yazısı kaydırınca kesilmiyor, sis gibi dağılıyor
