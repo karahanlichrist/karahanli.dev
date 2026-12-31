@@ -26,6 +26,7 @@ müzik       her girişte listemden rastgele bir şarkı, ses 5'te
 ### `~ $ head degisiklikler.txt`
 
 ```text
+31 ara   son dinlediğim şarkı kartta görünüyor
 30 ara   yeni heykel: Immaculate Heart
 30 ara   github bölümü 10 dakikada bir yenileniyor
 30 ara   kopyalama koruması: heykel başka adreste çalışmıyor
